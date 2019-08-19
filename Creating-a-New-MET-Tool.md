@@ -14,8 +14,8 @@ To add a new tool to the autoconf build system:
 
 3. Edit \<category\>/Makefile.am
 ```
-SUBDIRS = \<existing tool\> \\
+SUBDIRS = <existing tool> \
     ...
-    \<existing_tool\> \\
+    <existing_tool> \
     new_tool
 ```
