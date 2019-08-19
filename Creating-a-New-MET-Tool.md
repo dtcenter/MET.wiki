@@ -13,8 +13,9 @@ To add a new tool to the autoconf build system:
 * new_tool_conf_info.h
 
 3. Edit \<category\>/Makefile.am
+```
 SUBDIRS = \<existing tool\> \\
     ...
     \<existing_tool\> \\
     new_tool
-
+```
