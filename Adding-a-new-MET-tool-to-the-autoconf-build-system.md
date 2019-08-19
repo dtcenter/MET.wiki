@@ -5,7 +5,7 @@ To add a new tool to the autoconf build system:
 
 1. Create a new subdir \<category\>/new_tool
 
-2. In the new_tool subdir, five files should be added.
+2. In the new_tool subdir, five files should be created.
 * Makefile.am
 * new_tool.cc
 * new_tool.h
