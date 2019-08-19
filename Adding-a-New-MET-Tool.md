@@ -1,0 +1,13 @@
+The source code for individual tools resides in $MET_DIR/met/src/tools/<category>/<toolname>.
+The <category> subdir can be either core, other, or tc_utils (tropical cyclone utils).
+
+To add a new tool to the autoconf build system:
+
+1. Create a new subdir <category>/<newtool>
+
+2. In the <newtool> subdir, five files must be added.
+* Makefile.am
+* new_tool.cc
+* new_tool.h
+* new_tool_conf_info.cc
+* new_tool_conf_info.h
