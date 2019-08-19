@@ -20,4 +20,9 @@ SUBDIRS = <existing tool> \
     new_tool
 ```
 
-4. Edit met/configure.ac and add the entry `src/tools/<category>/new_tool/Makefile` to the AC_CONFIG_FILES() argument list.
+4. In met/data/config, one file should be created:
+* NewToolConfig_default
+
+5. Edit met/data/config/Makefile.am and add a NewToolConfig_default entry to the config_DATA list
+
+6. Edit met/configure.ac and add the entry `src/tools/<category>/new_tool/Makefile` to the AC_CONFIG_FILES() argument list
