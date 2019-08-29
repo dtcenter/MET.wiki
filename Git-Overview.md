@@ -60,6 +60,13 @@ or create and switch to new branch \
 * Push branch to **remote** repository \
 `git push origin <branch>`
 
+* Merge develop to branch \
+`git checkout develop` \
+`git pull` \
+`git checkout <branch>` \
+`git merge develop` \
+`git push`
+
 * Merge branch to master \
 `git checkout master` \
 `git merge <branch>` \
