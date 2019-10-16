@@ -1,5 +1,5 @@
-<nowiki>
-netcdf tc\_rmw\_dev\_test\_out {
+```
+netcdf tc_rmw_dev_test_out {
 dimensions:
 	range = 100 ;
 	azimuth = 180 ;
@@ -60,4 +60,4 @@ variables:
 		RMW:units = "nautical_miles" ;
 		RMW:standard_name = "radius_max_wind" ;
 }
-<\nowiki>
+```
