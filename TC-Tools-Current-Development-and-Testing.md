@@ -105,36 +105,31 @@ variables:
 		pressure:long_name = "pressure" ;
 		pressure:units = "millibars" ;
 		pressure:standard_name = "pressure" ;
-	double PRMSL(range, azimuth) ;
-		PRMSL:long_name = "Pressure Reduced to MSL" ;
+	double PRMSL_min(range, azimuth) ;
+		PRMSL_min:long_name = "Minimum Pressure Reduced to MSL" ;
+		PRMSL_min:units = "Pa" ;
+	double PRMSL_max(range, azimuth) ;
+		PRMSL_max:long_name = "Maximum Pressure Reduced to MSL" ;
+		PRMSL_max:units = "Pa" ;
+	double PRMSL_mean(range, azimuth) ;
+		PRMSL_mean:long_name = "Mean Pressure Reduced to MSL" ;
 		PRMSL:units = "Pa" ;
-	double RH(range, azimuth, pressure) ;
-		RH:long_name = "Relative Humidity" ;
-		RH:units = "%" ;
-	double TMP(range, azimuth, pressure) ;
-		TMP:long_name = "Temperature" ;
-		TMP:units = "K" ;
-	double UGRD(range, azimuth, pressure) ;
-		UGRD:long_name = "U-Component of Wind" ;
-		UGRD:units = "m/s" ;
-	double VGRD(range, azimuth, pressure) ;
-		VGRD:long_name = "V-Component of Wind" ;
-		VGRD:units = "m/s" ;
-	double tangential_wind(range, azimuth, pressure) ;
-		tangential_wind:long_name = "Tangential-Component of Wind" ;
-		tangential_wind:units = "m/s" ;
-	double radial_wind(range, azimuth, pressure) ;
-		radial_wind:long_name = "Radial-Component of Wind" ;
-		radial_wind:units = "m/s" ;
+	double PRMSL_stdev(range, azimuth) ;
+		PRMSL_mean:long_name = "Standard Deviation Pressure Reduced to MSL" ;
+		PRMSL:units = "Pa" ;
         ...
 	double TMP_min(range, azimuth, pressure) ;
-		TMP:long_name = "Minimum Temperature" ;
-		TMP:units = "K" ;
+		TMP_min:long_name = "Minimum Temperature" ;
+		TMP_min:units = "K" ;
 	double TMP_max(range, azimuth, pressure) ;
-		TMP:long_name = "Maximum Temperature" ;
-		TMP:units = "K" ;
+		TMP_max:long_name = "Maximum Temperature" ;
+		TMP_max:units = "K" ;
 	double TMP_mean(range, azimuth, pressure) ;
-		TMP:long_name = "Mean Temperature" ;
-		TMP:units = "K" ;
+		TMP_mean:long_name = "Mean Temperature" ;
+		TMP_mean:units = "K" ;
+	double TMP_stdev(range, azimuth, pressure) ;
+		TMP_stdev:long_name = "Standard Deviation Temperature" ;
+		TMP_stdev:units = "K" ;
+        ...
 }
 ```
