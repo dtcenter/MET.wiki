@@ -48,6 +48,12 @@ variables:
 	double VGRD(range, azimuth, pressure, track_point) ;
 		VGRD:long_name = "V-Component of Wind" ;
 		VGRD:units = "m/s" ;
+	double tangential_wind(range, azimuth, pressure, track_point) ;
+		tangential_wind:long_name = "Tangential-Component of Wind" ;
+		tangential_wind:units = "m/s" ;
+	double radial_wind(range, azimuth, pressure, track_point) ;
+		radial_wind:long_name = "Radial-Component of Wind" ;
+		radial_wind:units = "m/s" ;
 	string TrackLines(track_line) ;
 	float Lat(track_point) ;
 		Lat:long_name = "Track Point Latitude" ;
@@ -112,5 +118,11 @@ variables:
 	double VGRD(range, azimuth, pressure) ;
 		VGRD:long_name = "V-Component of Wind" ;
 		VGRD:units = "m/s" ;
+	double tangential_wind(range, azimuth, pressure) ;
+		tangential_wind:long_name = "Tangential-Component of Wind" ;
+		tangential_wind:units = "m/s" ;
+	double radial_wind(range, azimuth, pressure) ;
+		radial_wind:long_name = "Radial-Component of Wind" ;
+		radial_wind:units = "m/s" ;
 }
 ```
