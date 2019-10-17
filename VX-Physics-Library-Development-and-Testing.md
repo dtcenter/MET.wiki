@@ -1,0 +1,1 @@
+[MetPy calc module](https://unidata.github.io/MetPy/latest/api/generated/metpy.calc.html#module-metpy.calc)
