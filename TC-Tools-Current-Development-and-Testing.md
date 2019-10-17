@@ -1,4 +1,4 @@
-# Sample TC-RMW output
+# Sample TC-RMW Output
 
 ```
 netcdf tc_rmw_dev_test_out {
@@ -83,7 +83,9 @@ TrackLines =
     "AL, 14, 2016092900, 03,  fv3, 147, 244N,  759W,  78,  971, XX,  64, NEQ, 0038, 0048, 0033, 0040, 1007,  204,  32,   0,   0,    ,   0,    ,   0,   0,           ,  ,   ,    ,   0,   0,   0,   0,       THERMO PARAMS,     -64,    1702,    2160, N, 10, DT, -999" ;
 ```
 
-# Proposed RMW-Analysis output
+# Proposed RMW-Analysis Config Options
+
+# Proposed RMW-Analysis Output
 ```
 netcdf rmw_analaysis_dev_test_out {
 dimensions:
@@ -124,5 +126,15 @@ variables:
 	double radial_wind(range, azimuth, pressure) ;
 		radial_wind:long_name = "Radial-Component of Wind" ;
 		radial_wind:units = "m/s" ;
+        ...
+	double TMP_min(range, azimuth, pressure) ;
+		TMP:long_name = "Minimum Temperature" ;
+		TMP:units = "K" ;
+	double TMP_max(range, azimuth, pressure) ;
+		TMP:long_name = "Maximum Temperature" ;
+		TMP:units = "K" ;
+	double TMP_mean(range, azimuth, pressure) ;
+		TMP:long_name = "Mean Temperature" ;
+		TMP:units = "K" ;
 }
 ```
