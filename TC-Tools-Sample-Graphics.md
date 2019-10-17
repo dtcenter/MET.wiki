@@ -1,1 +1,6 @@
+![](https://github.com/NCAR/METdg/blob/master/graphics/tc_rmw_range_azi_2016100423.png)
+![](https://github.com/NCAR/METdg/blob/master/graphics/tc_rmw_cross_section_2016100423.png)
+![](https://github.com/NCAR/METdg/blob/master/graphics/tc_rmw_range_azi_2016100500.png)
+![](https://github.com/NCAR/METdg/blob/master/graphics/tc_rmw_cross_section_2016100500.png)
 ![](https://github.com/NCAR/METdg/blob/master/graphics/tc_rmw_range_azi_2016100503.png)
+![](https://github.com/NCAR/METdg/blob/master/graphics/tc_rmw_cross_section_2016100503.png)
