@@ -1,6 +1,6 @@
 [MetPy calc module](https://unidata.github.io/MetPy/latest/api/generated/metpy.calc.html#module-metpy.calc)
 
-`
+```
 ////////////////////////////////////////////////////////////////////////
 
 double virtual_temperature(double temperature, double mixing_ratio);
@@ -35,4 +35,4 @@ void height_from_pressure(int nlev,
     double* pressure, double* height);
 
 ////////////////////////////////////////////////////////////////////////
-`
+```
