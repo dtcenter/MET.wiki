@@ -84,6 +84,43 @@ TrackLines =
 ```
 
 # Proposed RMW-Analysis Config Options
+```
+//
+// Storm identifiers
+//
+storm_id = [];
+
+//
+// Basins
+//
+basin = [];
+
+//
+// Cyclone numbers
+//
+cyclone = [];
+
+//
+// Storm names
+//
+storm_name = [];
+
+//
+// Valid model time window
+//
+valid_beg = "";
+valid_end = "";
+
+//
+// Model initialization hours
+//
+init_hour = [];
+
+//
+// Required lead time in hours
+//
+lead_req = [];
+```
 
 # Proposed RMW-Analysis Output
 ```
