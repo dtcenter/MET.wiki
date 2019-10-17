@@ -77,3 +77,40 @@ TrackLines =
     "AL, 14, 2016092900, 03,  fv3, 147, 244N,  759W,  78,  971, XX,  64, NEQ, 0038, 0048, 0033, 0040, 1007,  204,  32,   0,   0,    ,   0,    ,   0,   0,           ,  ,   ,    ,   0,   0,   0,   0,       THERMO PARAMS,     -64,    1702,    2160, N, 10, DT, -999" ;
 ```
 
+# Proposed RMW-Analysis output
+```
+netcdf rmw_analaysis_dev_test_out {
+dimensions:
+	range = 100 ;
+	azimuth = 180 ;
+	pressure = 6 ;
+variables:
+	float range(range) ;
+		range:long_name = "range" ;
+		range:units = "kilometers" ;
+		range:standard_name = "range" ;
+	float azimuth(azimuth) ;
+		azimuth:long_name = "azimuth" ;
+		azimuth:units = "degrees_clockwise_from_north" ;
+		azimuth:standard_name = "azimuth" ;
+	float pressure(pressure) ;
+		pressure:long_name = "pressure" ;
+		pressure:units = "millibars" ;
+		pressure:standard_name = "pressure" ;
+	double PRMSL(range, azimuth) ;
+		PRMSL:long_name = "Pressure Reduced to MSL" ;
+		PRMSL:units = "Pa" ;
+	double RH(range, azimuth, pressure) ;
+		RH:long_name = "Relative Humidity" ;
+		RH:units = "%" ;
+	double TMP(range, azimuth, pressure) ;
+		TMP:long_name = "Temperature" ;
+		TMP:units = "K" ;
+	double UGRD(range, azimuth, pressure) ;
+		UGRD:long_name = "U-Component of Wind" ;
+		UGRD:units = "m/s" ;
+	double VGRD(range, azimuth, pressure) ;
+		VGRD:long_name = "V-Component of Wind" ;
+		VGRD:units = "m/s" ;
+}
+```
