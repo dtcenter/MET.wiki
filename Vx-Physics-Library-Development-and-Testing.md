@@ -1,6 +1,6 @@
 [MetPy calc module](https://unidata.github.io/MetPy/latest/api/generated/metpy.calc.html#module-metpy.calc)
 
-```
+```c
 ////////////////////////////////////////////////////////////////////////
 
 double virtual_temperature(double temperature, double mixing_ratio);
