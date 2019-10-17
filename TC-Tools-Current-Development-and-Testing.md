@@ -84,6 +84,10 @@ TrackLines =
 ```
 
 # Proposed RMW-Analysis Config Options
+
+## RMW-Analysis Track Filter
+[ATCF Format](https://www.nrlmry.navy.mil/atcf_web/docs/database/new/abrdeck.html)
+
 ```
 //
 // Storm identifiers
