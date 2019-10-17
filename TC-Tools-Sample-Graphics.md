@@ -1,0 +1,1 @@
+![](https://github.com/NCAR/METdg/blob/master/graphics/tc_rmw_range_azi_2016100503.png)
