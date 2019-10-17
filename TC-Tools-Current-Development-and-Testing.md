@@ -111,17 +111,7 @@ storm_name = [];
 valid_beg = "";
 valid_end = "";
 
-//
-// Model initialization hours
-//
-init_hour = [];
-
-//
-// Required lead time in hours
-//
-lead_req = [];
-
-
+...
 ```
 
 # Proposed RMW-Analysis Output
