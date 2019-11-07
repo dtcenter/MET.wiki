@@ -153,7 +153,7 @@ variables:
 ## Wrapper
 
 * Normalize histograms to probability distribution functions
-
-  _p(A)_, _p(A, B)_
-
-* _\<A\>(B) =_ sum_<sub>A</sub> A p(A, B)_
+*  _p(A)_, _p(A, B)_
+* _\<A\>(B) =_ sum _<sub>A</sub> A p(A, B)_
+* _\<B\>(A) =_ sum _<sub>B</sub> B p(A, B)_
+* standard deviations, correlation, higher moments
