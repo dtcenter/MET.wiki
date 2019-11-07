@@ -45,31 +45,31 @@ variables:
 		TMP_L0:units = "K" ;
 	uint hist_PRMSL_L0_SAO(PRMSL_L0) ;
 		hist_PRMSL_L0_SAO:name = "hist_PRMSL_L0_SAO" ;
-		hist_PRMSL_L0_SAO:long_name = "histogram of PRMSL at L0" ;
+		hist_PRMSL_L0_SAO:long_name = "histogram of PRMSL at L0 over SAO" ;
 		hist_PRMSL_L0_SAO:level = "L0" ;
 		hist_PRMSL_L0_SAO:desc = "NA" ;
 		hist_PRMSL_L0_SAO:masking_region = "SAO" ;
 		hist_PRMSL_L0_SAO:smoothing_method = "NEAREST" ;
 		hist_PRMSL_L0_SAO:smoothing_neighborhood = 1 ;
 	uint hist_PRMSL_L0_NAO(PRMSL_L0) ;
-		hist_PRMSL_L0_NAO:name = "hist_PRMSL" ;
-		hist_PRMSL_L0_NAO:long_name = "histogram of PRMSL at L0" ;
+		hist_PRMSL_L0_NAO:name = "hist_PRMSL_L0_NAO" ;
+		hist_PRMSL_L0_NAO:long_name = "histogram of PRMSL at L0 over NAO" ;
 		hist_PRMSL_L0_NAO:level = "L0" ;
 		hist_PRMSL_L0_NAO:desc = "NA" ;
 		hist_PRMSL_L0_NAO:masking_region = "NAO" ;
 		hist_PRMSL_L0_NAO:smoothing_method = "NEAREST" ;
 		hist PRMSL_L0_NAO:smoothing_neighborhood = 1 ;
 	uint hist_TMP_L0_SAO(TMP_L0) ;
-		hist_TMP_L0_SAO:name = "hist_TMP" ;
-		hist_TMP_L0_SAO:long_name = "histogram of TMP at L0" ;
+		hist_TMP_L0_SAO:name = "hist_TMP_L0_SAO" ;
+		hist_TMP_L0_SAO:long_name = "histogram of TMP at L0 over SAO" ;
 		hist_TMP_L0_SAO:level = "L0" ;
 		hist_TMP_L0_SAO:desc = "NA" ;
 		hist_TMP_L0_SAO:masking_region = "SAO" ;
 		hist_TMP_L0_SAO:smoothing_method = "NEAREST" ;
 		hist_TMP_L0_SAO:smoothing_neighborhood = 1 ;
 	uint hist_TMP_L0_NAO(TMP_L0) ;
-		hist_TMP_L0_NAO:name = "hist_TMP" ;
-		hist_TMP_L0_NAO:long_name = "histogram of TMP at L0" ;
+		hist_TMP_L0_NAO:name = "hist_TMP_L0_NAO" ;
+		hist_TMP_L0_NAO:long_name = "histogram of TMP at L0 over NAO" ;
 		hist_TMP_L0_NAO:level = "L0" ;
 		hist_TMP_L0_NAO:desc = "NA" ;
 		hist_TMP_L0_NAO:masking_region = "NAO" ;
@@ -92,6 +92,8 @@ variables:
 
 # Proposed Grid-Diagnostics Config Options
 
+## Joint Histograms Specification?
+
 ```
     field = [
         {
@@ -108,4 +110,10 @@ variables:
         }
     ]
     joint = ["#1 #4"]; // PRMSL/L0 with TMP/P500
+```
+
+## Range Specification?
+
+```
+    range = [<250, 310]; // K
 ```
