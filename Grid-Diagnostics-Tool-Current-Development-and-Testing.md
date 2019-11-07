@@ -98,7 +98,7 @@ variables:
 }
 ```
 
-## Bin specification?
+## Bin interval output?
 
 ```
 data:
