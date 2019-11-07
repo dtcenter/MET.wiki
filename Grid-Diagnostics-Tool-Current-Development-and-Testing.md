@@ -98,7 +98,8 @@ variables:
 }
 ```
 
-## Bin output?
+## Bin specification?
+
 ```
 data:
 
@@ -148,3 +149,8 @@ variables:
 ```
     range = [<250, 310]; // K
 ```
+
+## Wrapper
+
+* Normalize histograms to probability distribution functions
+  _p(A)_, _p(A, B)_
