@@ -103,8 +103,8 @@ variables:
         {
           name = "TMP";
           level = ["P1000", "P800", "P500"];
-          n_bins = 40;
-          range = [270, 310]; // K
+          n_bins = 70;
+          range = [240, 310]; // K
         }
     ]
     joint = ["#1 #4"]; // PRMSL/L0 with TMP/P500
