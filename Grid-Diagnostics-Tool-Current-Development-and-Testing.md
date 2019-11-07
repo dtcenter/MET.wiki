@@ -41,8 +41,16 @@ dimensions:
 variables:
 	float PRMSL_L0(PRMSL_L0) ;
 		PRMSL_L0:units = "Pa" ;
+	float PRMSL_L0_min(PRMSL_L0) ;
+		PRMSL_L0_min:units = "Pa" ;
+	float PRMSL_L0_max(PRMSL_L0) ;
+		PRMSL_L0_max:units = "Pa" ;
 	float TMP_L0(TMP_L0) ;
 		TMP_L0:units = "K" ;
+	float TMP_L0_min(TMP_L0) ;
+		TMP_L0_min:units = "K" ;
+	float TMP_L0_max(TMP_L0) ;
+		TMP_L0_max:units = "K" ;
 	uint hist_PRMSL_L0_SAO(PRMSL_L0) ;
 		hist_PRMSL_L0_SAO:name = "hist_PRMSL_L0_SAO" ;
 		hist_PRMSL_L0_SAO:long_name = "histogram of PRMSL at L0 over SAO" ;
@@ -90,9 +98,20 @@ variables:
 }
 ```
 
+## Bin output?
+```
+data:
+
+ TMP_L0 = 270.5, 271.5, ..., 309.5 ;  
+
+ TMP_L0_min = 270, 271, ..., 309 ;  
+
+ TMP_L0_max = 271, 272, ..., 310 ;  
+```
+
 # Proposed Grid-Diagnostics Config Options
 
-## Joint Histograms Specification?
+## Joint histograms specification?
 
 ```
     field = [
@@ -112,7 +131,19 @@ variables:
     joint = ["#1 #4"]; // PRMSL/L0 with TMP/P500
 ```
 
-## Range Specification?
+```
+dimensions:
+	PRMSL_L0 = 100 ;
+	TMP_P1000 = 70 ;
+	TMP_P800 = 70 ;
+	TMP_P500 = 70 ;
+variables:
+	...
+	uint hist_PRMSL_L0_TMP_P500_NAO(PRMSL_L0, TMP_P500) ;
+	...
+```
+
+## Open-ended range specification required?
 
 ```
     range = [<250, 310]; // K
