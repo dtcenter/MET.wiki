@@ -156,4 +156,4 @@ variables:
 
   _p(A)_, _p(A, B)_
 
-* _\<A\>(B) =_ sum_ A p(A, B)_
+* _\<A\>(B) =_ sum _<sub>A</sub> p(A, B)_
