@@ -8,4 +8,4 @@ November 26
 `tools/core/mode/singlevar`
 `tools/core/mode/multivar`
 
-* Common .o files to either `vx\_shapedata` or `tools/core/mode`
+* Common .o files to either `vx_shapedata` or `tools/core/mode`
